@@ -24,6 +24,7 @@ Then visit `http://localhost:8080`.
 - [ ] Verify the technical skills listed in `index.html` match what you can confidently discuss in an interview.
 - [x] Add your GitHub NMVS repository link (`https://github.com/vishnu27-ctrl/NMVS-Project`).
 - [x] Add your GitHub profile link (`https://github.com/vishnu27-ctrl`).
-- [ ] Add your LinkedIn profile link, professional email address, and preferred phone number in the Contact section.
+- [x] Add your LinkedIn profile link (`https://www.linkedin.com/in/vishnu-gudala-052982446`).
+- [ ] Add your professional email address and preferred phone number in the Contact section.
 - [ ] Attach your latest resume.
 - [ ] Publish your portfolio website and test it on mobile.
