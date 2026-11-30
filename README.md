@@ -1,0 +1,29 @@
+# Gudala Vishnu Vardhan Reddy — Portfolio
+
+Personal portfolio website for **Gudala Vishnu Vardhan Reddy**, Aspiring Software Developer and student at **Andhra Polytechnic** (Expected completion: 2027), featuring **NMVS (Network Monitoring and Visualization System)**.
+
+## Files
+
+- `index.html` — Portfolio structure and content
+- `styles.css` — Responsive layout, dark/light theme, and visual styling
+- `script.js` — Theme persistence, mobile navigation, skill filtering, and form feedback
+
+## Preview Locally
+
+Open `index.html` directly in your browser, or run a local static server:
+
+```bash
+python -m http.server 8080
+```
+
+Then visit `http://localhost:8080`.
+
+## Before Applying for Jobs
+
+- [ ] Add your exact diploma course and branch in `index.html` (Education section).
+- [ ] Verify the technical skills listed in `index.html` match what you can confidently discuss in an interview.
+- [ ] Add your GitHub NMVS repository link in the Featured Project section.
+- [x] Add your GitHub profile link (`https://github.com/vishnu27-ctrl`).
+- [ ] Add your LinkedIn profile link, professional email address, and preferred phone number in the Contact section.
+- [ ] Attach your latest resume.
+- [ ] Publish your portfolio website and test it on mobile.
