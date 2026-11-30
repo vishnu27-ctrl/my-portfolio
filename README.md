@@ -21,7 +21,7 @@ Then visit `http://localhost:8080`.
 
 ## Before Applying for Jobs
 
-- [ ] Add your exact diploma course and branch in `index.html` (Education section).
+- [x] Add your exact diploma course and branch (`Diploma – Computer Engineering`, 80%) and SSC (`Good Shepherd School`, 531/600, 88.5%) in `index.html` and `resume.html`.
 - [ ] Verify the technical skills listed in `index.html` match what you can confidently discuss in an interview.
 - [x] Add your GitHub NMVS repository link (`https://github.com/vishnu27-ctrl/NMVS-Project`).
 - [x] Add your GitHub profile link (`https://github.com/vishnu27-ctrl`).
