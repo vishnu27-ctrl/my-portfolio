@@ -5,6 +5,7 @@ Personal portfolio website for **Gudala Vishnu Vardhan Reddy**, Aspiring Softwar
 ## Files
 
 - `index.html` — Portfolio structure and content
+- `resume.html` — Clean, print-ready resume page (with Print / Save as PDF)
 - `styles.css` — Responsive layout, dark/light theme, and visual styling
 - `script.js` — Theme persistence, mobile navigation, skill filtering, and form feedback
 
@@ -26,5 +27,5 @@ Then visit `http://localhost:8080`.
 - [x] Add your GitHub profile link (`https://github.com/vishnu27-ctrl`).
 - [x] Add your LinkedIn profile link (`https://www.linkedin.com/in/vishnu-gudala-052982446`).
 - [x] Add your professional email address (`vishnugudala27@gmail.com`) and preferred phone number (`9133612451`) in the Contact section.
-- [ ] Attach your latest resume.
+- [x] Attach your latest resume (`resume.html`).
 - [ ] Publish your portfolio website and test it on mobile.
