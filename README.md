@@ -25,6 +25,6 @@ Then visit `http://localhost:8080`.
 - [x] Add your GitHub NMVS repository link (`https://github.com/vishnu27-ctrl/NMVS-Project`).
 - [x] Add your GitHub profile link (`https://github.com/vishnu27-ctrl`).
 - [x] Add your LinkedIn profile link (`https://www.linkedin.com/in/vishnu-gudala-052982446`).
-- [ ] Add your professional email address and preferred phone number in the Contact section.
+- [x] Add your professional email address (`vishnugudala27@gmail.com`) and preferred phone number (`9133612451`) in the Contact section.
 - [ ] Attach your latest resume.
 - [ ] Publish your portfolio website and test it on mobile.
