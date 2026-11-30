@@ -22,7 +22,7 @@ Then visit `http://localhost:8080`.
 
 - [ ] Add your exact diploma course and branch in `index.html` (Education section).
 - [ ] Verify the technical skills listed in `index.html` match what you can confidently discuss in an interview.
-- [ ] Add your GitHub NMVS repository link in the Featured Project section.
+- [x] Add your GitHub NMVS repository link (`https://github.com/vishnu27-ctrl/NMVS-Project`).
 - [x] Add your GitHub profile link (`https://github.com/vishnu27-ctrl`).
 - [ ] Add your LinkedIn profile link, professional email address, and preferred phone number in the Contact section.
 - [ ] Attach your latest resume.
